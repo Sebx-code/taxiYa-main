@@ -1,11 +1,11 @@
 <?php
 
 return [
-    'default' => env('BROADCAST_DRIVER', 'pusher'),
+    'default' => env('BROADCAST_DRIVER', 'log'),
 
     'connections' => [
-        'pusher' => [
-            'driver' => 'pusher',
+        'log' => [
+            'driver' => 'log',
             'key' => env('PUSHER_APP_KEY'),
             'secret' => env('PUSHER_APP_SECRET'),
             'app_id' => env('PUSHER_APP_ID'),
@@ -23,7 +23,7 @@ return [
         ],
 
         'reverb' => [
-            'driver' => 'reverb',
+            'driver' => 'null',
             'key' => env('REVERB_APP_KEY'),
             'secret' => env('REVERB_APP_SECRET'),
             'app_id' => env('REVERB_APP_ID'),
